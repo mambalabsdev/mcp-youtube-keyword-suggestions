@@ -214,7 +214,7 @@ server.registerTool(
       "Get YouTube's own search box suggestions for seed keywords, per country and language, with optional A to Z, question word, and preposition expansion. Returns one row per unique suggestion with its rank, the query that produced it, and the expansion, plus a free summary row per seed.",
     annotations: {
       title: "Get YouTube keyword suggestions",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
