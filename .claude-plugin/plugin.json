@@ -1,0 +1,50 @@
+{
+  "name": "mamba-youtube-keyword-suggestions",
+  "displayName": "YouTube Keyword Suggestions",
+  "version": "1.0.4",
+  "description": "MCP server for YouTube Keyword Suggestions: YouTube autocomplete keyword research with A to Z expansion.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/youtube-keyword-suggestions",
+  "repository": "https://github.com/mambalabsdev/mcp-youtube-keyword-suggestions",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "youtube",
+    "keyword-research",
+    "autocomplete",
+    "seo",
+    "video-seo",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/youtube-keyword-suggestions",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-youtube-keyword-suggestions/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-youtube-keyword-suggestions": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-youtube-keyword-suggestions@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
