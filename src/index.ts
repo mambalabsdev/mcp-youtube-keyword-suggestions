@@ -225,6 +225,7 @@ server.registerTool(
       country: z.string().optional().describe("Two letter country code for the suggestions, for example US, GB, DE, IN. Default US."),
       language: z.string().optional().describe("Two letter language code, for example en, de, es, ja. Default en."),
       max_suggestions_per_keyword: z.number().optional().describe("Unique suggestions returned per seed, across all its queries. Default 300, maximum 1000."),
+      google_cross_check: z.boolean().optional().describe("true also sends each query to Google web search autocomplete and adds also_on_google and google_rank to every suggestion row. No extra charge. Default false."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },

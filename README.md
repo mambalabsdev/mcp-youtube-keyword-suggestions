@@ -82,6 +82,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `country` | string | no | Two letter country code for the suggestions, for example US, GB, DE, IN. Default US. |
 | `language` | string | no | Two letter language code, for example en, de, es, ja. Default en. |
 | `max_suggestions_per_keyword` | number | no | Unique suggestions returned per seed, across all its queries. Default 300, maximum 1000. |
+| `google_cross_check` | boolean | no | true also sends each query to Google web search autocomplete and adds also_on_google and google_rank to every suggestion row. No extra charge. Default false. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing
