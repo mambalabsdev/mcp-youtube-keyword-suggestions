@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs YouTube Keyword Suggestions actor on Apify. YouTube autocomplete keywords as rows.
 
+![YouTube Keyword Suggestions output sample](docs/screenshots/youtube-keyword-suggestions.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
